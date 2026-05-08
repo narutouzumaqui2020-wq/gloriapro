@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLORIA PRO HEX • ENGINEERED RECOVERY</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap');
+        
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .title-font { font-family: 'Space Grotesk', sans-serif; }
+        
+        .neon-orange { text-shadow: 0 0 15px #FF8000, 0 0 30px #FF8000; }
+        .glass { background: rgba(18, 18, 18, 0.75); backdrop-filter: blur(24px); }
+        .scanline { background: linear-gradient(transparent, rgba(255,128,0,0.08), transparent); }
+    </style>
+</head>
+<body class="bg-[#121212] text-white overflow-x-hidden">
+
+    <!-- NAV (mantenido premium) -->
+    <nav class="fixed top-0 z-50 glass border-b border-white/10 w-full">
+        <div class="max-w-screen-2xl mx-auto px-8 py-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 border-2 border-[#FF8000] rotate-45 flex items-center justify-center">
+                    <span class="text-[#FF8000] text-2xl -rotate-45 font-black">H</span>
+                </div>
+                <span class="title-font text-3xl tracking-tighter font-semibold">GLORIA <span class="text-[#FF8000]">PRO HEX</span></span>
+            </div>
+            <button class="px-8 py-4 bg-[#FF8000] text-black font-semibold hover:scale-105 transition-all">BUY SYSTEM</button>
+        </div>
+    </nav>
+
+    <!-- HERO (mejorado) -->
+    <section class="min-h-screen hero-bg flex items-center relative">
+        <div class="max-w-screen-2xl mx-auto px-8 pt-20 grid grid-cols-2 gap-16 items-center">
+            <div>
+                <h1 class="title-font text-7xl leading-none font-bold tracking-tighter neon-orange">
+                    ENGINEERED FOR<br>ELITE RECOVERY
+                </h1>
+                <p class="text-2xl text-gray-400 mt-6">No es yogurt. Es un sistema biomecánico de recuperación de alto rendimiento.</p>
+                <button class="mt-10 px-12 py-6 bg-[#FF8000] text-xl font-semibold text-black hover:bg-white transition-all">ACTIVATE HEX SYSTEM</button>
+            </div>
+            <!-- Botella premium -->
+            <div class="relative flex justify-center">
+                <div class="w-96 h-[620px] bg-gradient-to-b from-zinc-900 to-black border-8 border-zinc-400 rounded-[4rem] relative overflow-hidden shadow-2xl">
+                    <div class="absolute top-12 left-1/2 -translate-x-1/2 w-64 h-96 bg-gradient-to-br from-orange-500 to-amber-400 rounded-3xl opacity-90"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-center">
+                            <div class="text-6xl font-black tracking-widest text-black">HEX</div>
+                            <div class="text-xs tracking-[4px] text-black/70">PRO RECOVERY</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN NUTRICIONAL RE-DISEÑADA (EL NUEVO CORAZÓN) -->
+    <section id="nutrition" class="py-32 bg-black border-t border-b border-white/10">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="flex justify-between items-end mb-16">
+                <div>
+                    <span class="px-6 py-2.5 bg-white/5 text-[#FF8000] text-sm tracking-widest border border-[#FF8000]/30">BIOMETRIC DASHBOARD</span>
+                    <h2 class="title-font text-6xl font-bold tracking-tighter mt-4">TOTAL SYSTEM OUTPUT</h2>
+                </div>
+                <div class="text-right">
+                    <div class="text-sm text-gray-400">1 SCOOP • 400ml</div>
+                    <div class="text-5xl font-mono text-[#FF8000]">285 kcal</div>
+                </div>
+            </div>
+
+            <!-- CAPA 1: RESUMEN RÁPIDO -->
+            <div class="grid grid-cols-4 gap-6 mb-24">
+                <div class="glass border border-white/10 rounded-3xl p-8 hover:border-[#FF8000]/50 transition-all group">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="text-[#FF8000] text-sm font-medium">PROTEÍNA</div>
+                            <div class="text-6xl font-mono font-bold mt-2" id="prot-count">31.6</div>
+                            <div class="text-sm text-gray-400">g</div>
+                        </div>
+                        <i class="fas fa-dumbbell text-4xl text-[#FF8000]/70 group-hover:scale-110 transition"></i>
+                    </div>
+                    <div class="h-1.5 bg-zinc-800 rounded mt-8 overflow-hidden">
+                        <div class="h-full w-[92%] bg-gradient-to-r from-[#FF8000] to-orange-600 animate-pulse"></div>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-6">Recuperación muscular acelerada + saciedad prolongada</p>
+                </div>
+
+                <div class="glass border border-white/10 rounded-3xl p-8 hover:border-[#FF8000]/50 transition-all group">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="text-[#FF8000] text-sm font-medium">ENERGÍA</div>
+                            <div class="text-6xl font-mono font-bold mt-2">285</div>
+                            <div class="text-sm text-gray-400">kcal</div>
+                        </div>
+                        <i class="fas fa-bolt text-4xl text-[#FF8000]/70"></i>
+                    </div>
+                    <div class="h-1.5 bg-zinc-800 rounded mt-8 overflow-hidden">
+                        <div class="h-full w-[85%] bg-gradient-to-r from-[#FF8000] to-orange-600"></div>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-6">Combustible optimizado para alto rendimiento</p>
+                </div>
+
+                <div class="glass border border-white/10 rounded-3xl p-8 hover:border-[#FF8000]/50 transition-all group">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="text-[#FF8000] text-sm font-medium">CARBOHIDRATOS</div>
+                            <div class="text-6xl font-mono font-bold mt-2">27.8</div>
+                            <div class="text-sm text-gray-400">g</div>
+                        </div>
+                        <i class="fas fa-chart-line text-4xl text-[#FF8000]/70"></i>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-14">Reposición de glucógeno con fuentes naturales</p>
+                </div>
+
+                <div class="glass border border-white/10 rounded-3xl p-8 hover:border-[#FF8000]/50 transition-all group">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="text-[#FF8000] text-sm font-medium">GRASAS</div>
+                            <div class="text-6xl font-mono font-bold mt-2">5.9</div>
+                            <div class="text-sm text-gray-400">g</div>
+                        </div>
+                        <i class="fas fa-seedling text-4xl text-[#FF8000]/70"></i>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-14">Perfil lipídico controlado y digestión ligera</p>
+                </div>
+            </div>
+
+            <!-- CAPA 2: DESGLOSE POR INGREDIENTE (Visual Stacked) -->
+            <div class="mb-24">
+                <h3 class="text-xl font-semibold mb-8 flex items-center gap-3">
+                    <span class="text-[#FF8000]">●</span> DESGLOSE MOLECULAR
+                </h3>
+                
+                <div class="glass rounded-3xl p-12">
+                    <div class="space-y-10">
+                        <!-- Base Láctea -->
+                        <div class="flex items-center gap-8">
+                            <div class="w-48">
+                                <div class="font-medium">BASE LÁCTEA</div>
+                                <div class="text-sm text-gray-400">200g • Estructura mineral</div>
+                            </div>
+                            <div class="flex-1 h-3 bg-zinc-800 rounded-full overflow-hidden">
+                                <div class="h-full w-[40%] bg-gradient-to-r from-zinc-300 to-white"></div>
+                            </div>
+                            <div class="w-40 text-right font-mono">
+                                115 kcal<br>
+                                <span class="text-gray-400">5.8g proteína</span>
+                            </div>
+                        </div>
+
+                        <!-- Mango -->
+                        <div class="flex items-center gap-8">
+                            <div class="w-48">
+                                <div class="font-medium text-[#FF8000]">MANGO REAL</div>
+                                <div class="text-sm text-gray-400">100g • Antioxidantes</div>
+                            </div>
+                            <div class="flex-1 h-3 bg-zinc-800 rounded-full overflow-hidden">
+                                <div class="h-full w-[25%] bg-gradient-to-r from-[#FF8000] to-orange-500"></div>
+                            </div>
+                            <div class="w-40 text-right font-mono text-[#FF8000]">
+                                60 kcal<br>
+                                <span class="text-gray-400">15g carbs</span>
+                            </div>
+                        </div>
+
+                        <!-- ISO Whey -->
+                        <div class="flex items-center gap-8">
+                            <div class="w-48">
+                                <div class="font-medium">ISO WHEY 90%</div>
+                                <div class="text-sm text-gray-400">1 scoop • Proteína aislada</div>
+                            </div>
+                            <div class="flex-1 h-3 bg-zinc-800 rounded-full overflow-hidden">
+                                <div class="h-full w-[35%] bg-gradient-to-r from-[#C0C0C0] to-white"></div>
+                            </div>
+                            <div class="w-40 text-right font-mono">
+                                110 kcal<br>
+                                <span class="text-gray-400">25g proteína</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CAPA 3: BENEFICIOS FUNCIONALES -->
+            <h3 class="text-xl font-semibold mb-8">BENEFICIOS BIOMECÁNICOS</h3>
+            <div class="grid grid-cols-3 gap-8">
+                <div class="glass p-8 rounded-3xl hover:ring-1 hover:ring-[#FF8000]/40 transition">
+                    <div class="text-[#FF8000] mb-4">SYNTHESIS</div>
+                    <div class="font-semibold text-xl">Síntesis proteica máxima</div>
+                    <div class="text-sm text-gray-400 mt-6">27g de proteína aislada activan la ventana anabólica en los primeros 30 minutos post-entrenamiento.</div>
+                </div>
+                <div class="glass p-8 rounded-3xl hover:ring-1 hover:ring-[#FF8000]/40 transition">
+                    <div class="text-[#FF8000] mb-4">RECOVERY</div>
+                    <div class="font-semibold text-xl">Recuperación acelerada</div>
+                    <div class="text-sm text-gray-400 mt-6">Combinación de aminoácidos + antioxidantes reduce inflamación muscular y DOMS.</div>
+                </div>
+                <div class="glass p-8 rounded-3xl hover:ring-1 hover:ring-[#FF8000]/40 transition">
+                    <div class="text-[#FF8000] mb-4">IMMUNE</div>
+                    <div class="font-semibold text-xl">Defensa celular</div>
+                    <div class="text-sm text-gray-400 mt-6">Vitamina C + betacarotenos del mango protegen contra estrés oxidativo inducido por entrenamiento intenso.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN INGREDIENTES MEJORADA -->
+    <section class="py-32 bg-[#0a0a0a]">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <h2 class="title-font text-5xl font-bold tracking-tighter text-center mb-20">PRECISION ENGINEERED INGREDIENTS</h2>
+            
+            <div class="grid grid-cols-3 gap-12">
+                <!-- Mango -->
+                <div class="group">
+                    <div class="h-80 bg-gradient-to-br from-orange-500/10 to-transparent border border-orange-500/30 rounded-3xl flex items-center justify-center text-8xl mb-8 transition-all group-hover:scale-105">🥭</div>
+                    <h3 class="text-3xl font-semibold mb-4 text-[#FF8000]">MANGO REAL</h3>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex justify-between"><span class="text-gray-400">Vitamina C + Betacarotenos</span><span class="font-mono">+</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Antioxidantes potentes</span><span class="font-mono">+</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Fibra natural + Digestión</span><span class="font-mono">+</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Energía sostenida</span><span class="font-mono">+</span></div>
+                    </div>
+                </div>
+
+                <!-- ISO Whey -->
+                <div class="group">
+                    <div class="h-80 bg-gradient-to-br from-zinc-400/10 to-transparent border border-white/30 rounded-3xl flex items-center justify-center text-8xl mb-8 transition-all group-hover:scale-105">🧬</div>
+                    <h3 class="text-3xl font-semibold mb-4">ISO WHEY 90%</h3>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex justify-between"><span class="text-gray-400">25g proteína aislada</span><span class="font-mono">→</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Absorción < 30 min</span><span class="font-mono">→</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Perfil completo de aminoácidos</span><span class="font-mono">→</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Baja lactosa</span><span class="font-mono">→</span></div>
+                    </div>
+                </div>
+
+                <!-- Base Láctea -->
+                <div class="group">
+                    <div class="h-80 bg-gradient-to-br from-white/10 to-transparent border border-white/30 rounded-3xl flex items-center justify-center text-8xl mb-8 transition-all group-hover:scale-105">🥛</div>
+                    <h3 class="text-3xl font-semibold mb-4">BASE LÁCTEA</h3>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex justify-between"><span class="text-gray-400">Calcio bio-disponible</span><span class="font-mono">■</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Soporte óseo y muscular</span><span class="font-mono">■</span></div>
+                        <div class="flex justify-between"><span class="text-gray-400">Matriz nutricional base</span><span class="font-mono">■</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Count-up animation
+        function animateValue(id, start, end, duration) {
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                const value = Math.floor(progress * (end - start) + start);
+                document.getElementById(id).textContent = value + (id === 'prot-count' ? '.6' : '');
+                if (progress < 1) window.requestAnimationFrame(step);
+            };
+            window.requestAnimationFrame(step);
+        }
+
+        window.onload = () => {
+            setTimeout(() => animateValue("prot-count", 0, 31, 1800), 800);
+        };
+    </script>
+</body>
+</html>
